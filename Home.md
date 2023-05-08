@@ -30,3 +30,5 @@ DBAN stands for Darik's Boot And Nuke which is a free data destruction program .
 8)Wait for DBAN to erase the hard drive(s)
 9)Verify DBAN has successfully erased the hard drive(s).
  
+https://www.n-able.com/blog/ssd-data-recovery-best-practices
+https://www.lifewire.com/how-to-erase-a-hard-drive-using-dban-2619148
